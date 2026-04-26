@@ -1,0 +1,14 @@
+# sample_output.json (save as .json file, not .py)
+
+{
+  "name": "Rahul Sharma",
+  "company": "GrowthX Digital",
+  "service_needed": "Sales Funnel Automation",
+  "budget": 7000,
+  "urgency": "Immediate",
+  "message": "We need a funnel setup urgently for lead generation campaigns.",
+  "lead_score": "Hot",
+  "reason": "High budget and immediate urgency detected.",
+  "confidence": "95%",
+  "response_message": "Hi Rahul, thanks for reaching out! Your sales funnel automation project sounds exciting. Since you're looking for an urgent setup, our team would love to help. Can we schedule a quick call this week?"
+}

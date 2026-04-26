@@ -1,0 +1,3 @@
+# requirements.txt (save as .txt file, not .py)
+
+python>=3.9
